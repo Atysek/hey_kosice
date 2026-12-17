@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T15:26:44+00:00",
+  "updated_at": "2026-12-17T16:28:55.377224Z",
   "events": [
     {
       "id": "goout:szqytny",
@@ -52,9 +52,19 @@
       "id": "goout:szdsspy",
       "source": "GoOut",
       "source_url": "https://goout.net/sk/alan-murin/szdsspy/",
-      "title": "Alan Murin",
+      "title": "Alan Murinn",
       "status": "needs_review",
-      "manual_overrides": {},
+      "manual_overrides": {
+        "title": "Alan Murinn",
+        "venue": "Spoločenský pavilón",
+        "address": "Trieda SNP 61, Košice",
+        "category": "Iné",
+        "is_free": false,
+        "price": 0,
+        "price_known": false,
+        "image_url": "https://goout.net/i/141/1412515-383.jpg",
+        "description": "**Alan Murin vyráža na svoje prvé oficiálne turné *Tak sa pozeraj tour 2027.*** Pre tri mestá pripravuje špeciálny koncertný koncept, ktorý nebude súčasťou jeho bežných vystúpení. Zaznejú obľúbené skladby aj novinky z albumu *Tak sa pozeraj* v jedinečnom prostredí a programe pripravenom pre toto turné. **Od 15 rokov, pod 15 rokov len v sprievode dospelej osoby.**"
+      },
       "seen_in_latest_listing": true,
       "last_seen_at": "2026-12-17T15:26:08+00:00",
       "description": "**Alan Murin vyráža na svoje prvé oficiálne turné *Tak sa pozeraj tour 2027.*** Pre tri mestá pripravuje špeciálny koncertný koncept, ktorý nebude súčasťou jeho bežných vystúpení. Zaznejú obľúbené skladby aj novinky z albumu *Tak sa pozeraj* v jedinečnom prostredí a programe pripravenom pre toto turné. **Od 15 rokov, pod 15 rokov len v sprievode dospelej osoby.**",
@@ -64,12 +74,13 @@
       "address": "Trieda SNP 61, Košice",
       "latitude": null,
       "longitude": null,
-      "price": null,
+      "price": 0,
       "currency": null,
       "image_url": "https://goout.net/i/141/1412515-383.jpg",
       "genre": null,
       "price_known": false,
-      "is_free": false
+      "is_free": false,
+      "category": "Iné"
     },
     {
       "id": "goout:szkcnpy",
