@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T16:28:55.377224Z",
+  "updated_at": "2026-12-17T16:29:34.705768Z",
   "events": [
     {
       "id": "goout:szqytny",
@@ -52,16 +52,16 @@
       "id": "goout:szdsspy",
       "source": "GoOut",
       "source_url": "https://goout.net/sk/alan-murin/szdsspy/",
-      "title": "Alan Murinn",
+      "title": "Alan Murin",
       "status": "needs_review",
       "manual_overrides": {
-        "title": "Alan Murinn",
+        "title": "Alan Murin",
         "venue": "Spoločenský pavilón",
         "address": "Trieda SNP 61, Košice",
         "category": "Iné",
         "is_free": false,
         "price": 0,
-        "price_known": false,
+        "price_known": true,
         "image_url": "https://goout.net/i/141/1412515-383.jpg",
         "description": "**Alan Murin vyráža na svoje prvé oficiálne turné *Tak sa pozeraj tour 2027.*** Pre tri mestá pripravuje špeciálny koncertný koncept, ktorý nebude súčasťou jeho bežných vystúpení. Zaznejú obľúbené skladby aj novinky z albumu *Tak sa pozeraj* v jedinečnom prostredí a programe pripravenom pre toto turné. **Od 15 rokov, pod 15 rokov len v sprievode dospelej osoby.**"
       },
@@ -78,7 +78,7 @@
       "currency": null,
       "image_url": "https://goout.net/i/141/1412515-383.jpg",
       "genre": null,
-      "price_known": false,
+      "price_known": true,
       "is_free": false,
       "category": "Iné"
     },
