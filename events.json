@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T16:29:34.705768Z",
+  "updated_at": "2026-12-17T16:30:18.432426Z",
   "events": [
     {
       "id": "goout:szqytny",
@@ -59,7 +59,7 @@
         "venue": "Spoločenský pavilón",
         "address": "Trieda SNP 61, Košice",
         "category": "Iné",
-        "is_free": false,
+        "is_free": true,
         "price": 0,
         "price_known": true,
         "image_url": "https://goout.net/i/141/1412515-383.jpg",
@@ -79,7 +79,7 @@
       "image_url": "https://goout.net/i/141/1412515-383.jpg",
       "genre": null,
       "price_known": true,
-      "is_free": false,
+      "is_free": true,
       "category": "Iné"
     },
     {
